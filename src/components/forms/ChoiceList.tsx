@@ -45,10 +45,10 @@ function ChoiceMarker({
     dashed && 'border-dashed border-muted-foreground/40',
   )
   if (multiple) {
-    return <Checkbox disabled aria-hidden className={className} />
+    return <Checkbox disabled inert className={className} />
   }
   return (
-    <RadioGroup disabled aria-hidden className="w-auto">
+    <RadioGroup disabled inert className="w-auto">
       <RadioGroupItem value="" className={className} />
     </RadioGroup>
   )

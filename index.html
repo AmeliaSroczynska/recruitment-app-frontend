@@ -7,8 +7,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      rel="preload"
+      as="style"
       href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Onest:wght@800&display=swap"
-      rel="stylesheet"
+      onload="
+        this.onload = null
+        this.rel = 'stylesheet'
+      "
+    />
+    <meta
+      name="description"
+      content="Rekrutownik - rekrutacja i wdrożenie nowych członków w organizacjach studenckich Politechniki Wrocławskiej."
     />
     <title>Rekrutownik</title>
   </head>

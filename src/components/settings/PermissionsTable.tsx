@@ -15,7 +15,6 @@ type Access = 'edit' | 'view' | 'none'
 const PERMISSIONS: [string, Access, Access, Access, Access][] = [
   ['Karta kandydata', 'edit', 'edit', 'edit', 'view'],
   ['Zgłoszenia', 'edit', 'edit', 'view', 'view'],
-  ['Statusy', 'edit', 'edit', 'none', 'view'],
   ['Formularz', 'edit', 'edit', 'none', 'view'],
   ['Rozmowy', 'edit', 'edit', 'none', 'view'],
   ['Kalendarz', 'edit', 'edit', 'none', 'view'],

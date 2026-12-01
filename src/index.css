@@ -16,10 +16,10 @@
   --secondary: #efeadc;
   --secondary-foreground: var(--foreground);
   --muted: var(--secondary);
-  --muted-foreground: #78736a;
+  --muted-foreground: #6c675e;
   --accent: var(--secondary);
   --accent-foreground: var(--foreground);
-  --destructive: #a45a46;
+  --destructive: #94503e;
   --border: #e5e0d3;
   --input: var(--border);
   --ring: var(--sage);

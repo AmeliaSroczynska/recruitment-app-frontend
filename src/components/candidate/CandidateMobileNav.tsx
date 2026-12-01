@@ -18,7 +18,7 @@ function CandidateMobileNav() {
           className={({ isActive }) =>
             cn(
               'flex flex-col items-center gap-1 text-xs font-medium',
-              isActive ? 'text-primary' : 'text-stone',
+              isActive ? 'text-primary' : 'text-muted-foreground',
             )
           }
         >

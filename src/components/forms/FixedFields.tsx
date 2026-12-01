@@ -10,7 +10,7 @@ function RequiredBadge({ required = true }: { required?: boolean }) {
     <Badge
       className={cn(
         required
-          ? 'bg-sand/50 text-ochre-dark'
+          ? 'bg-sand/30 text-ochre-dark'
           : 'bg-muted text-muted-foreground',
       )}
     >

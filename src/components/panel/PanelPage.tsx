@@ -38,6 +38,7 @@ function PanelPage({ title, breadcrumb, actions, children }: PanelPageProps) {
             <Link
               to={`/organization/${membership.edition_id}/more`}
               className="md:hidden"
+              aria-label="Więcej"
             >
               <UserAvatar user={user} className="size-10" />
             </Link>

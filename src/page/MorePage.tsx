@@ -106,7 +106,7 @@ function MorePage() {
             <>
               <MoreLink
                 icon={TextAlignStart}
-                label="Formularze"
+                label="Formularz"
                 to={`${basePath}/forms`}
               />
               <ItemSeparator className="my-0" />

@@ -33,7 +33,7 @@ const MENU: MenuGroup[] = [
     items: [
       { label: 'Zgłoszenia', path: 'applications', icon: Ticket },
       {
-        label: 'Formularze',
+        label: 'Formularz',
         path: 'forms',
         icon: TextAlignStart,
         access: 'recruitment',

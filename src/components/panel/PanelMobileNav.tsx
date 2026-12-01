@@ -27,7 +27,7 @@ function PanelMobileNav() {
             end
             className={cn(
               'flex flex-col items-center gap-[3px] text-[10.5px] leading-[15.2px] font-medium',
-              isActive ? 'text-primary' : 'text-stone',
+              isActive ? 'text-primary' : 'text-muted-foreground',
             )}
           >
             <span

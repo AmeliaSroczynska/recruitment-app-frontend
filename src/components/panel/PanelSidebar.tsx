@@ -67,7 +67,7 @@ function PanelSidebar() {
           .filter((group) => group.items.length > 0)
           .map((group) => (
             <SidebarGroup key={group.label} className="pt-1.5">
-              <SidebarGroupLabel className="text-xs font-medium tracking-[0.1px] text-sage group-data-[collapsible=icon]:mt-0">
+              <SidebarGroupLabel className="text-xs font-medium tracking-[0.1px] text-sage-light group-data-[collapsible=icon]:mt-0">
                 {group.label}
               </SidebarGroupLabel>
               <SidebarMenu className="gap-0.5">
@@ -105,7 +105,7 @@ function PanelSidebar() {
                   <span className="truncate text-sm font-medium">
                     {getDisplayName(user)}
                   </span>
-                  <span className="truncate text-xs text-sage">
+                  <span className="truncate text-xs text-sage-light">
                     {user.email}
                   </span>
                 </span>

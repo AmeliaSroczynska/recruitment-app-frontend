@@ -134,7 +134,7 @@ function QuestionCard({
           pressed={question.is_required}
           onPressedChange={(isRequired) => save({ is_required: isRequired })}
           disabled={!canEdit}
-          aria-label={
+          title={
             question.is_required
               ? 'Zmień na opcjonalne'
               : 'Zmień na obowiązkowe'

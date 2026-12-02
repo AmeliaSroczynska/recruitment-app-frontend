@@ -88,8 +88,8 @@ function AssignInterviewersDialog({
             Prowadzą rozmowę
           </DialogTitle>
           <DialogDescription>
-            Zaznacz osoby, które poprowadzą tę rozmowę. Na liście są rekruterzy
-            i koordynatorzy tej edycji.
+            Zaznacz osoby, które poprowadzą tę rozmowę. Na liście są rekruterzy,
+            mentorzy i koordynatorzy tej edycji.
           </DialogDescription>
         </DialogHeader>
         {members ? (

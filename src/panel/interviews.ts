@@ -53,7 +53,7 @@ type InterviewAnswer = {
 
 const NEW_TEMPLATE_NAME = 'Nowy szablon'
 
-const INTERVIEWER_ROLES = ['coordinator', 'recruiter']
+const INTERVIEWER_ROLES = ['coordinator', 'recruiter', 'mentor']
 
 function getQuestionEntry(templateId: number): EntryKind {
   return {

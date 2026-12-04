@@ -118,7 +118,9 @@ function ConsentNotice({
       starszych niż 2 lata są usuwane automatycznie. Przechowują je zewnętrzni
       dostawcy: Neon (baza danych), Vercel (hosting), Supabase Storage (pliki) i
       Gmail (wysyłka e-maili). Treść odpowiedzi, bez imienia, nazwiska i adresu
-      e-mail, może trafić do Gemini API od Google.
+      e-mail, może trafić do Gemini API od Google. Dane mogą trafić do USA na
+      podstawie decyzji Komisji Europejskiej (EU-US Data Privacy Framework) lub
+      standardowych klauzul umownych.
     </p>
   )
 }

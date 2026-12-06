@@ -1,73 +1,40 @@
-# React + TypeScript + Vite
+# Aplikacja webowa do procesów rekrutacyjnych i wdrożeniowych w organizacjach studenckich - frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Backend jest w osobnym repozytorium: [recruitment-app-backend](https://github.com/AmeliaSroczynska/recruitment-app-backend).
 
-Currently, two official plugins are available:
+## Gdzie działa
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Aplikacja jest dostępna pod adresem https://rekrutownik.vercel.app. Zapytania do `/api/` Vercel przekazuje do backendu https://rekrutownik-backend.vercel.app (plik `vercel.json`).
 
-## React Compiler
+## Technologie
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React 19, TypeScript, Vite, Tailwind CSS v4, komponenty shadcn/ui, ikony lucide-react, React Router, Recharts (wykresy), dnd-kit (przeciąganie).
 
-## Expanding the ESLint configuration
+## Co jest w projekcie
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- `src/page/` - ekrany aplikacji (logowanie, panel organizacji, panel kandydata, publiczny formularz, strona główna)
+- `src/components/` - komponenty pogrupowane według funkcji (np. `applications`, `forms`, `interviews`, `onboarding`, `settings`), a w `ui/` komponenty shadcn
+- `src/auth/` - stan zalogowanego użytkownika i ochrona stron wymagających logowania
+- `src/lib/api.ts` - funkcja do komunikacji z API backendu
+- `src/panel/` - typy i uprawnienia ról w panelu organizacji
+- `src/index.css` - kolory, fonty i motyw Tailwinda
+- `.github/workflows/` - CI (Prettier, ESLint, build)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Jak uruchomić lokalnie
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Potrzebny jest Node.js 22 (minimum 20.19) i uruchomiony lokalnie backend (http://localhost:8000).
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Aplikacja działa pod http://localhost:5173. Vite przekazuje zapytania `/api` do backendu na porcie 8000 (`vite.config.ts`), więc nie trzeba ustawiać CORS.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Sprawdzanie kodu
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run format:check
+npm run lint
+npm run build
 ```

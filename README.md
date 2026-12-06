@@ -1,4 +1,4 @@
-# Aplikacja webowa do procesów rekrutacyjnych i wdrożeniowych w organizacjach studenckich - frontend
+# Aplikacja webowa do zarządzania procesami rekrutacyjnymi i wdrożeniowymi w organizacjach studenckich - frontend
 
 Backend jest w osobnym repozytorium: [recruitment-app-backend](https://github.com/AmeliaSroczynska/recruitment-app-backend).
 
